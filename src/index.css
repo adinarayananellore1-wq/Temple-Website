@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { margin: 0; padding: 0; }
+
+@keyframes bgzoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.15); }
+}
+
+.bg-zoom {
+  animation: bgzoom 18s ease-in-out infinite alternate;
+  will-change: transform;
+}
